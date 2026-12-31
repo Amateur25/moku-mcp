@@ -1,0 +1,94 @@
+Moku:Lab has been discontinued. See suggested replacement product here.
+Moku:Lab
+
+Enable flexible testing with 200 MHz bandwidth, low-latency control, and affordable multi-instrument integration.
+
+Download datasheet
+Instruments Featured resources Specs & capabilities Technical documents
+New: GenInst Studio
+
+Moku:Lab now supports GenInst Studio. Build application-specific test instruments in minutes with a simple prompt. 
+
+Try it now
+Key benefits of Moku:Lab
+Accelerates design and test with a full suite of instruments
+
+Investigate research challenges with 14+ precision instruments made with R&D in mind.
+
+Maximizes performance with powerful software
+
+Run multiple instruments simultaneously and build custom signal processing pipelines.
+
+Enables highly experimental research applications
+
+Deliver rapid insights with powerful tools, making it easy to extract meaningful results.
+
+Evolves with your project needs
+
+Work smarter with custom FPGA programming, API support, and continuously evolving software.
+
+Experience a new way to test
+
+Whether you’re verifying an early design prototype or making advanced optical measurements, Moku:Lab contains the instruments you need, available in an instant. Moku:Lab is a reconfigurable hardware platform that combines the digital signal processing power of an FPGA with versatile, low-noise analog inputs and outputs. Simplify your workflow with access to a full suite of high-performance instruments that enable you to make end-to-end product measurements with a single device.
+
+Multiple instruments in a single platform
+
+Consolidate old racks and stacks into one piece of powerful equipment that provides the instruments you need to optimize design and test. As the software evolves, you get instant access to valuable new features sent directly to your Moku device — with no new hardware required.
+
+Explore the instruments available for Moku:Lab
+
+Configure your Moku:Lab
+GenInst
+Lock-in Amplifier
+Laser Lock Box
+Time & Frequency Analyzer
+Phasemeter
+Frequency Response Analyzer
+Arbitrary Waveform Generator
+Waveform Generator
+Oscilloscope
+Spectrum Analyzer
+PID Controller
+Digital Filter Box
+FIR Filter Builder
+Data Logger
+Logic Analyzer / Pattern Generator
+Neural Network
+Related resources
+See all resources
+Key specs & capabilities
+2 analog inputs
+DC to 200 MHz, 500 MSa/s
+2 analog outputs
+DC to 300 MHz, 1 GSa/s
+Input voltage noise
+Better than 30 nV/√Hz above 100k Hz
+Timebase accuracy
+Better than 500 ppb
+
+See full specifications
+
+Specialized software for demanding applications
+
+It’s easy to make Allan deviation measurements with the Moku:Lab Phasemeter. Quantify the stability of clocks and other oscillators with built-in functionality on high-performance instrumentation.
+
+Read the app note
+Essential tools to enable your breakthroughs
+
+In highly innovative labs where every second counts, you need flexible equipment that supports rapid experimentation and discovery. Learn how researchers at the University of Alberta used the Moku:Lab Lock-in Amplifier to develop ultra-sensitive devices to improve dark matter detection technology.
+
+Read the case study
+
+Create custom instruments with natural language.
+
+GenInst Studio extends the flexibility of Moku by enabling you to generate validated, application-specific instruments from a simple prompt. Instead of developing custom FPGA code, describe the functionality you need and deploy a tailored instrument directly to your Moku device in minutes.
+
+Learn more
+Technical Documents
+See all documents
+Get started with Moku:Go
+
+Contact us to learn more.
+
+Schedule a demo
+View pricing

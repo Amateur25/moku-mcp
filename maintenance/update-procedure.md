@@ -1,0 +1,1 @@
+更新归档和清单中的来源哈希后，执行 python tools/kb.py build 与 python tools/kb.py validate。

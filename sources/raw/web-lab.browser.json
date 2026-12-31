@@ -1,0 +1,547 @@
+{
+  "links": [
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/"
+    },
+    {
+      "text": "Products",
+      "url": "https://liquidinstruments.com/products/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokudelta/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokupro/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokugo/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/geninst-studio/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/neural-network/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/multi-instrument-mode/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/moku-compile/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/download/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/apis/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/utilities/"
+    },
+    {
+      "text": "Instruments",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/oscilloscope/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/spectrum-analyzer/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/frequency-response-analyzer/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/lock-in-amplifier/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/phasemeter/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/logic-analyzer-pattern-generator/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/time-frequency-analyzer/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/data-logger/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/waveform-generator/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/arbitrary-waveform-generator/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/pid-controller/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/digital-filter-box/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/fir-filter-builder/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/laser-lock-box/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/geninst-studio/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/gigabit-streamer/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/custom-instrument/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/neural-network/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/multi-instrument-mode/"
+    },
+    {
+      "text": "Applications",
+      "url": "http://liquidinstruments.com/applications"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/optics-and-photonics/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/microscopy-and-spectroscopy/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/photon-counting/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/quantum-optics/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/aerospace-and-defense-instrumentation/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/component-test/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/automated-test/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/semiconductor-test/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/control-systems-bode-analysis/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/mems-testing/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/generative-instrumentation/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/ai-and-machine-learning/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/solutions/education-and-research/"
+    },
+    {
+      "text": "Resources",
+      "url": "https://liquidinstruments.com/resources/supporting-material/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/application-notes/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/blog/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/case-studies/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/coursework/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/ebooks/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/resources/supporting-material/product-documentation/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/publications/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/webinars/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/white-papers/"
+    },
+    {
+      "text": "Support",
+      "url": "https://liquidinstruments.com/support/"
+    },
+    {
+      "text": "Company",
+      "url": "https://liquidinstruments.com/company/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/support/contact-us-general-sales/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/company/about-liquid-instruments/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/company/leadership/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/partners/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/category/blog/news-updates/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/press/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/events/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/company/careers/"
+    },
+    {
+      "text": "Store",
+      "url": "https://liquidinstruments.com/store/"
+    },
+    {
+      "text": "",
+      "url": "https://liquidinstruments.com/support/"
+    },
+    {
+      "text": " 0",
+      "url": "https://liquidinstruments.com/cart/"
+    },
+    {
+      "text": "English\n▼",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": " Chinese (Simplified)",
+      "url": "https://liquidinstruments.com/zh-CN/products/hardware-platforms/mokulab/"
+    },
+    {
+      "text": " English",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/"
+    },
+    {
+      "text": " Japanese",
+      "url": "https://liquidinstruments.com/ja/products/hardware-platforms/mokulab/"
+    },
+    {
+      "text": " Korean",
+      "url": "https://liquidinstruments.com/ko/products/hardware-platforms/mokulab/"
+    },
+    {
+      "text": "Instruments",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#instruments"
+    },
+    {
+      "text": "Featured resources",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#resources"
+    },
+    {
+      "text": "Specs & capabilities",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#specs"
+    },
+    {
+      "text": "Technical documents",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#documents"
+    },
+    {
+      "text": "Register for the webinar",
+      "url": "https://liquidinstruments.com/webinars/live-build-session-build-your-own-multi-channel-trigger-with-geninst/"
+    },
+    {
+      "text": "here",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokupro/"
+    },
+    {
+      "text": "Download datasheet",
+      "url": "https://download.liquidinstruments.com/documentation/datasheet/hardware/mokulab/Datasheet-MokuLab.pdf"
+    },
+    {
+      "text": "Instruments",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#instruments"
+    },
+    {
+      "text": "Featured resources",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#resources"
+    },
+    {
+      "text": "Specs & capabilities",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#specs"
+    },
+    {
+      "text": "Technical documents",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#documents"
+    },
+    {
+      "text": "Try it now",
+      "url": "https://liquidinstruments.com/geninst-studio"
+    },
+    {
+      "text": "Configure your Moku:Lab",
+      "url": "https://liquidinstruments.com/product/mokulab/"
+    },
+    {
+      "text": "GenInst",
+      "url": "https://liquidinstruments.com/geninst-studio/"
+    },
+    {
+      "text": "Lock-in Amplifier",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/lock-in-amplifier-mokulab/"
+    },
+    {
+      "text": "Laser Lock Box",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/laser-lock-box-mokulab/"
+    },
+    {
+      "text": "Time & Frequency Analyzer",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/time-frequency-analyzer/"
+    },
+    {
+      "text": "Phasemeter",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/phasemeter-mokulab/"
+    },
+    {
+      "text": "Frequency Response Analyzer",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/frequency-response-analyzer-mokulab/"
+    },
+    {
+      "text": "Arbitrary Waveform Generator",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/arbitrary-waveform-generator-mokulab/"
+    },
+    {
+      "text": "Waveform Generator",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/waveform-generator-mokulab/"
+    },
+    {
+      "text": "Oscilloscope",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/oscilloscope-mokulab/"
+    },
+    {
+      "text": "Spectrum Analyzer",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/spectrum-analyzer-mokulab/"
+    },
+    {
+      "text": "PID Controller",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/pid-controller-mokulab/"
+    },
+    {
+      "text": "Digital Filter Box",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/digital-filter-box-mokulab/"
+    },
+    {
+      "text": "FIR Filter Builder",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/fir-filter-builder-mokulab/"
+    },
+    {
+      "text": "Data Logger",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/data-logger-mokulab/"
+    },
+    {
+      "text": "Logic Analyzer / Pattern Generator",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/logic-analyzer-pattern-generator/"
+    },
+    {
+      "text": "Neural Network",
+      "url": "https://liquidinstruments.com/neural-network/"
+    },
+    {
+      "text": "See all resources",
+      "url": "https://liquidinstruments.com/resources/"
+    },
+    {
+      "text": "See full specifications",
+      "url": "https://download.liquidinstruments.com/documentation/specs/hardware/mokulab/MokuLab-Specifications.pdf?hsCtaTracking=eb3ed8b2-be46-455f-9f5b-921d61171710%7C62246ce4-7533-4200-8965-bd386fd8d7d1"
+    },
+    {
+      "text": "Read the app note",
+      "url": "https://liquidinstruments.com/blog/2019/11/12/measuring-allan-deviation-a-guide-to-allan-deviation-with-mokulabs-phasemeter/"
+    },
+    {
+      "text": "Lock-in Amplifier",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/lock-in-amplifier-mokulab/"
+    },
+    {
+      "text": "Read the case study",
+      "url": "https://liquidinstruments.com/blog/2022/04/27/advancing-the-search-for-dark-matter-with-mokulab/"
+    },
+    {
+      "text": "GenInst Studio",
+      "url": "https://liquidinstruments.com/geninst-studio"
+    },
+    {
+      "text": "Learn more",
+      "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/#"
+    },
+    {
+      "text": "See all documents",
+      "url": "https://liquidinstruments.com/resources/supporting-material/product-documentation/"
+    },
+    {
+      "text": "Schedule a demo",
+      "url": "https://liquidinstruments.com/request-product-demo/"
+    },
+    {
+      "text": "View pricing",
+      "url": "https://liquidinstruments.com/product/moku-go/"
+    },
+    {
+      "text": "Products",
+      "url": "https://liquidinstruments.com/products/"
+    },
+    {
+      "text": "Instruments",
+      "url": "https://liquidinstruments.com/products/integrated-instruments/"
+    },
+    {
+      "text": "Resources",
+      "url": "https://liquidinstruments.com/resources/"
+    },
+    {
+      "text": "Support",
+      "url": "https://liquidinstruments.com/support/"
+    },
+    {
+      "text": "Company",
+      "url": "https://liquidinstruments.com/company/"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://liquidinstruments.com/support/contact-us-general-sales/"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "https://liquidinstruments.com/privacy/"
+    },
+    {
+      "text": "Terms of Use",
+      "url": "https://liquidinstruments.com/terms-of-use/"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "http://www.liquidinstruments.com/privacy/"
+    }
+  ],
+  "text": "Moku:Lab has been discontinued. See suggested replacement product here.\nMoku:Lab\n\nEnable flexible testing with 200 MHz bandwidth, low-latency control, and affordable multi-instrument integration.\n\nDownload datasheet\nInstruments Featured resources Specs & capabilities Technical documents\nNew: GenInst Studio\n\nMoku:Lab now supports GenInst Studio. Build application-specific test instruments in minutes with a simple prompt. \n\nTry it now\nKey benefits of Moku:Lab\nAccelerates design and test with a full suite of instruments\n\nInvestigate research challenges with 14+ precision instruments made with R&D in mind.\n\nMaximizes performance with powerful software\n\nRun multiple instruments simultaneously and build custom signal processing pipelines.\n\nEnables highly experimental research applications\n\nDeliver rapid insights with powerful tools, making it easy to extract meaningful results.\n\nEvolves with your project needs\n\nWork smarter with custom FPGA programming, API support, and continuously evolving software.\n\nExperience a new way to test\n\nWhether you’re verifying an early design prototype or making advanced optical measurements, Moku:Lab contains the instruments you need, available in an instant. Moku:Lab is a reconfigurable hardware platform that combines the digital signal processing power of an FPGA with versatile, low-noise analog inputs and outputs. Simplify your workflow with access to a full suite of high-performance instruments that enable you to make end-to-end product measurements with a single device.\n\nMultiple instruments in a single platform\n\nConsolidate old racks and stacks into one piece of powerful equipment that provides the instruments you need to optimize design and test. As the software evolves, you get instant access to valuable new features sent directly to your Moku device — with no new hardware required.\n\nExplore the instruments available for Moku:Lab\n\nConfigure your Moku:Lab\nGenInst\nLock-in Amplifier\nLaser Lock Box\nTime & Frequency Analyzer\nPhasemeter\nFrequency Response Analyzer\nArbitrary Waveform Generator\nWaveform Generator\nOscilloscope\nSpectrum Analyzer\nPID Controller\nDigital Filter Box\nFIR Filter Builder\nData Logger\nLogic Analyzer / Pattern Generator\nNeural Network\nRelated resources\nSee all resources\nKey specs & capabilities\n2 analog inputs\nDC to 200 MHz, 500 MSa/s\n2 analog outputs\nDC to 300 MHz, 1 GSa/s\nInput voltage noise\nBetter than 30 nV/√Hz above 100k Hz\nTimebase accuracy\nBetter than 500 ppb\n\nSee full specifications\n\nSpecialized software for demanding applications\n\nIt’s easy to make Allan deviation measurements with the Moku:Lab Phasemeter. Quantify the stability of clocks and other oscillators with built-in functionality on high-performance instrumentation.\n\nRead the app note\nEssential tools to enable your breakthroughs\n\nIn highly innovative labs where every second counts, you need flexible equipment that supports rapid experimentation and discovery. Learn how researchers at the University of Alberta used the Moku:Lab Lock-in Amplifier to develop ultra-sensitive devices to improve dark matter detection technology.\n\nRead the case study\n\nCreate custom instruments with natural language.\n\nGenInst Studio extends the flexibility of Moku by enabling you to generate validated, application-specific instruments from a simple prompt. Instead of developing custom FPGA code, describe the functionality you need and deploy a tailored instrument directly to your Moku device in minutes.\n\nLearn more\nTechnical Documents\nSee all documents\nGet started with Moku:Go\n\nContact us to learn more.\n\nSchedule a demo\nView pricing",
+  "title": "Moku:Lab with 15+ Integrated Instruments - Liquid Instruments",
+  "url": "https://liquidinstruments.com/products/hardware-platforms/mokulab/"
+}

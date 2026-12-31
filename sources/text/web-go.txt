@@ -1,0 +1,100 @@
+Moku:Go
+
+Tackle everyday lab tasks with this versatile, easy-to-use solution for quick experiments and testing with 30 MHz bandwidth.
+
+Download datasheet
+Meet Moku
+Instruments Featured resources Specs & capabilities Technical documents
+New: GenInst Studio
+
+Moku:Go now supports GenInst Studio. Build application-specific test instruments in minutes with a simple prompt.
+
+Try it now
+Key benefits of Moku:Go
+Goes beyond the essentials in one device
+
+With 15+ instruments and integrated power supplies, you can achieve more, faster.
+
+Enables end-to-end product test from anywhere
+
+From the lab to the classroom, take your bench with you wherever you go.
+
+Runs custom code for real-time development
+
+Work smarter with custom FPGA programming and API support.
+
+Delivers the best value in its class
+
+Harness advanced capabilities unavailable from other devices in its class.
+
+A better way to simplify your bench
+
+Moku:Go combines a compact hardware design with intuitive software to provide test essentials and tools for complex applications — all in a single device. From audio and power electronics to analog and digital design, use Moku:Go to explore and test concepts with flexibility and ease.
+
+With access to 15+ instruments, from an Oscilloscope to a PID Controller, Moku:Go has the right equipment for your application. The easy-to-use GUI helps simplify design, debug, and data collection. Tackle more advanced applications with the ability to implement custom FPGA code, API support, and specialized instruments like the Lock-in Amplifier and Laser Lock Box, previously unavailable in this device class.
+
+Download the software
+Multiple instruments in a single platform
+
+Consolidate old racks and stacks into one piece of portable equipment that provides the instruments you need to optimize design and test. As the software evolves, you get instant access to valuable new features sent directly to your Moku device — with no new hardware required.
+
+Explore the instruments available for Moku:Go
+
+Configure your Moku:Go
+GenInst
+Lock-in Amplifier
+Laser Lock Box
+Time & Frequency Analyzer
+Phasemeter
+Frequency
+Response Analyzer
+Arbitrary Waveform
+Generator
+Waveform Generator
+Oscilloscope / Voltmeter
+Spectrum Analyzer
+PID Controller
+Digital Filter Box
+FIR Filter Builder
+Data Logger
+Logic Analyzer / Pattern Generator
+Neural Network
+Related resources
+See all resources
+Key specs & capabilities
+2 analog inputs
+Up to 30 MHz, 125 MSa/s
+2 analog outputs
+Up to 20 MHz, 125 MSa/s
+Digital I/O
+16 channels, 125 MSa/s  per channel
+Power Supply
+4 channels
+Lightweight design
+1.7 lb / 750 g
+
+See full specs & capabilities
+
+Design, test, validate, repeat
+
+With Moku:Go, you don’t need to compromise between number of benchtop instruments and number of capabilities. Moku:Go provides the right tool for the job at a fraction of the cost. If you’re a validation or test engineer, you can use Moku:Go for troubleshooting new designs at your bench, or take advantage of its portability to easily gather critical data in remote or nontraditional settings.
+
+Read the case study
+Modern tools to elevate engineering education
+
+To prepare undergraduate students for the next-generation workforce, engineering education programs should be equipped with the latest tools and technology. Designed with an intuitive user interface, Moku:Go provides an enjoyable learning experience while reinforcing fundamental concepts and making advanced topics more accessible, sooner.
+
+See coursework
+Turn your ideas into custom instruments in minutes.
+
+Create custom instruments for Moku using natural language. GenInst Studio generates, validates, and deploys application-specific instruments in minutes, giving every engineer access to personalized instrumentation without FPGA development.
+
+Learn more
+Technical Documents
+See all documents
+Get started with Moku:Go
+
+Contact us to learn more.
+
+Schedule a demo
+View pricing
